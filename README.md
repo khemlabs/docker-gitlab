@@ -1,6 +1,6 @@
 # docker-gitlab
 
-Docker Compose stack for deploying **GitLab EE** on a development server behind [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy).
+Docker Compose stack for deploying **GitLab CE** on a development server behind [nginx-proxy](https://github.com/nginx-proxy/nginx-proxy).
 
 ## How it works
 
@@ -46,14 +46,14 @@ Open `.env` and fill in every value:
 nano .env   # or use your preferred editor
 ```
 
-| Variable | Description | Example |
-|---|---|---|
-| `GITLAB_VERSION` | GitLab EE image version | `17.10.0` |
-| `GITLAB_HOSTNAME` | FQDN for GitLab — must match your DNS record | `gitlab.example.com` |
-| `GITLAB_SSH_PORT` | Host port for SSH access (avoid 22 — it's the server's own SSH) | `2222` |
-| `GITLAB_HOME` | Absolute path on the host for persistent data | `/srv/gitlab` |
-| `LETSENCRYPT_EMAIL` | Email for Let's Encrypt certificate notifications | `admin@example.com` |
-| `NGINX_PROXY_NETWORK` | Docker network shared with nginx-proxy | `nginx-proxy` |
+| Variable              | Description                                                     | Example              |
+| --------------------- | --------------------------------------------------------------- | -------------------- |
+| `GITLAB_VERSION`      | GitLab EE image version                                         | `17.10.0`            |
+| `GITLAB_HOSTNAME`     | FQDN for GitLab — must match your DNS record                    | `gitlab.example.com` |
+| `GITLAB_SSH_PORT`     | Host port for SSH access (avoid 22 — it's the server's own SSH) | `2222`               |
+| `GITLAB_HOME`         | Absolute path on the host for persistent data                   | `/srv/gitlab`        |
+| `LETSENCRYPT_EMAIL`   | Email for Let's Encrypt certificate notifications               | `admin@example.com`  |
+| `NGINX_PROXY_NETWORK` | Docker network shared with nginx-proxy                          | `nginx-proxy`        |
 
 ### 3. Create the data directories
 
